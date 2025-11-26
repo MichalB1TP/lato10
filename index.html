@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantyczny Układ 10</title>
+    <style>
+        body {
+            margin: 0 auto; 
+            padding: 0;
+            width: 600px;
+            height: 500px; 
+            box-sizing: border-box; 
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header, main, footer {
+            border: 1px solid black; 
+            width: 600px;
+            text-align: center;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            margin: 0;
+            padding: 0;
+        }
+
+        header, footer {
+            height: 100px; 
+            padding: 15px 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        header {
+            border-bottom: 1px solid black;
+        }
+        footer {
+            border-top: 1px solid black;
+        }
+        
+        main {
+            height: 600px; 
+            display: flex; 
+            flex-direction: column; 
+            border-top: none; 
+            border-bottom: none;
+            align-items: center;
+        }
+
+        main h4 {
+            width: 100%;
+            height: 50px;
+            text-align: left;
+            padding-left: 10px;
+            margin: 10px 0 0 0;
+            box-sizing: border-box;
+        }
+
+        article {
+            width: 500px;
+            height: 450px;
+            border: 1px solid black;
+            display: flex;
+            flex-direction: row;
+            margin-top: 10px;
+        }
+
+        article section {
+            width: 50%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .lewa {
+            border-right: 1px solid black;
+        }
+
+        h1, h3, h4, p {
+            margin: 0;
+            font-weight: normal; 
+            font-size: 16px; 
+        }
+
+    </style>
+</head>
+<body>
+    <B><P>INF.03-10-25.06-SG</P></B>
+
+    <header>
+        <h1>Blok nagłówkowy</h1>
+    </header>
+
+    <main>
+        <h4>Blok główny</h4>
+        
+        <article>
+            <section class="lewa">
+                <h3>sekcja lewa</h3>
+            </section>
+            <section>
+                <h3>sekcja prawa</h3>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>Blok stopki</p>
+    </footer>
+
+</body>
+</html>
